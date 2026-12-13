@@ -1,0 +1,6 @@
+{
+  "name": "Verve Threads",
+  "description": "Modern minimalist streetwear and everyday essential apparel storefront with interactive fit guidance and shopping bag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

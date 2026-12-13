@@ -1,0 +1,176 @@
+import { Product } from '../types';
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 'heavyweight-oversized-tee',
+    name: 'Heavyweight Oversized Tee',
+    category: 'Tops',
+    price: 58,
+    image: '/src/assets/images/verve_oversized_tee_1797181318389.jpg',
+    fabricSpec: '310gsm Combed Jersey',
+    stockStatus: 'In Stock',
+    stockNote: 'Ready to ship within 24 hours',
+    tag: 'Core Uniform',
+    description:
+      'Cut with dropped shoulders and a dense 310gsm combed organic cotton knit that holds an architectural boxy silhouette wash after wash.',
+    fitNotes:
+      'Relaxed boxy fit — take your usual size for signature streetwear drape, or size down one for a closer shoulder line.',
+    measurements: {
+      S: 'Chest 45" · Length 27.5"',
+      M: 'Chest 47" · Length 28.5"',
+      L: 'Chest 49" · Length 29.5"',
+      XL: 'Chest 51" · Length 30.5"',
+    },
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: [
+      { name: 'Bone', hex: '#EBE7DF' },
+      { name: 'Washed Charcoal', hex: '#3A3A38' },
+      { name: 'Sage Mist', hex: '#8A9386' },
+    ],
+    weatherTags: ['warm', 'mild'],
+    occasionTags: ['everyday', 'layering'],
+  },
+  {
+    id: 'relaxed-cargo-pants',
+    name: 'Relaxed Cargo Pants',
+    category: 'Bottoms',
+    price: 128,
+    image: '/src/assets/images/verve_cargo_pants_1797181318567.jpg',
+    fabricSpec: '240gsm Cotton Ripstop',
+    stockStatus: 'In Stock',
+    stockNote: 'Available in all waist sizes',
+    tag: 'Bestseller',
+    description:
+      'Engineered in crisp cotton-nylon ripstop with articulated knee pleats, bellows cargo pockets, and concealed ankle drawcords for adjustable hem volume.',
+    fitNotes:
+      'Relaxed straight-leg drape — true to waist size with room through the thigh. Cinch the interior drawcord for a tapered sneaker stack.',
+    measurements: {
+      S: 'Waist 29–30" · Inseam 30"',
+      M: 'Waist 31–32" · Inseam 30.5"',
+      L: 'Waist 33–34" · Inseam 31"',
+      XL: 'Waist 35–36" · Inseam 31.5"',
+    },
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: [
+      { name: 'Slate Olive', hex: '#63685E' },
+      { name: 'Carbon Black', hex: '#1F1F1E' },
+      { name: 'Warm Stone', hex: '#C7C1B5' },
+    ],
+    weatherTags: ['mild', 'cool'],
+    occasionTags: ['everyday', 'utility'],
+  },
+  {
+    id: 'structured-box-hoodie',
+    name: 'Structured Box Hoodie',
+    category: 'Tops',
+    price: 118,
+    image: '/src/assets/images/verve_structured_hoodie_1797181318897.jpg',
+    fabricSpec: '480gsm French Terry',
+    stockStatus: 'In Stock',
+    stockNote: 'Ready to ship within 24 hours',
+    description:
+      'Milled from dry-hand 480gsm unbrushed French terry with a double-layered hood that frames cleanly without drawstrings and wide 2x2 ribbed cuffs.',
+    fitNotes:
+      'Cropped-boxy streetwear proportion — take your usual size for relaxed layering over tees, or size up for an oversized winter silhouette.',
+    measurements: {
+      S: 'Chest 46" · Length 25.5"',
+      M: 'Chest 48" · Length 26.5"',
+      L: 'Chest 50" · Length 27.5"',
+      XL: 'Chest 52" · Length 28.5"',
+    },
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: [
+      { name: 'Espresso Charcoal', hex: '#383430' },
+      { name: 'Heather Ash', hex: '#B8B5AF' },
+      { name: 'Obsidian', hex: '#181817' },
+    ],
+    weatherTags: ['mild', 'cool'],
+    occasionTags: ['everyday', 'layering'],
+  },
+  {
+    id: 'camp-linen-shirt',
+    name: 'Breezy Camp Linen Shirt',
+    category: 'Tops',
+    price: 94,
+    image: '/src/assets/images/verve_linen_shirt_1797181319432.jpg',
+    fabricSpec: '175gsm Belgian Flax',
+    stockStatus: 'Low Stock',
+    stockNote: 'Low stock — final seasonal batch',
+    tag: 'Seasonal Edit',
+    description:
+      'Woven from pre-washed Belgian flax linen with an open camp collar, mother-of-pearl buttons, and straight vented hem for warm-weather ease.',
+    fitNotes:
+      'Easy relaxed drape — cut slightly generous across the chest for airflow. True to size for an effortless open or buttoned wear.',
+    measurements: {
+      S: 'Chest 43" · Length 27"',
+      M: 'Chest 45" · Length 28"',
+      L: 'Chest 47" · Length 29"',
+      XL: 'Chest 49" · Length 30"',
+    },
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: [
+      { name: 'Chalk White', hex: '#F2EFE9' },
+      { name: 'Oatmeal', hex: '#D8D0C2' },
+      { name: 'Slate Navy', hex: '#2E3A48' },
+    ],
+    weatherTags: ['warm', 'mild'],
+    occasionTags: ['smart', 'everyday'],
+  },
+  {
+    id: 'cropped-workwear-jacket',
+    name: 'Cropped Workwear Jacket',
+    category: 'Outerwear',
+    price: 175,
+    image: '/src/assets/images/verve_cropped_jacket_1797181319883.jpg',
+    fabricSpec: '12oz Washed Canvas',
+    stockStatus: 'Low Stock',
+    stockNote: 'Low stock — 6 pieces remaining',
+    tag: 'Limited Run',
+    description:
+      'Heavy 12oz enzyme-washed cotton duck canvas jacket featuring twin chest flap pockets, brushed cotton twill lining, and a matte two-way metal zipper.',
+    fitNotes:
+      'Cropped boxy outerwear cut — sits cleanly at the hip. Take your normal size to layer comfortably over a tee or midweight knit.',
+    measurements: {
+      S: 'Chest 45" · Length 24.5"',
+      M: 'Chest 47" · Length 25.5"',
+      L: 'Chest 49" · Length 26.5"',
+      XL: 'Chest 51" · Length 27.5"',
+    },
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: [
+      { name: 'Tobacco', hex: '#7A5433' },
+      { name: 'Washed Charcoal', hex: '#343536' },
+      { name: 'Deep Olive', hex: '#434B3E' },
+    ],
+    weatherTags: ['mild', 'cool'],
+    occasionTags: ['utility', 'layering', 'everyday'],
+  },
+  {
+    id: 'pleated-wide-trousers',
+    name: 'Pleated Wide Trousers',
+    category: 'Bottoms',
+    price: 138,
+    image: '/src/assets/images/verve_wide_trousers_1797181320212.jpg',
+    fabricSpec: '290gsm Wool-Twill Blend',
+    stockStatus: 'In Stock',
+    stockNote: 'Ready to ship within 24 hours',
+    description:
+      'Double-pleated wide-leg trousers tailored in a wrinkle-resistant wool-twill blend that bridges crisp smart-casual styling with relaxed streetwear volume.',
+    fitNotes:
+      'Tailored high-mid rise with a fluid wide leg — take your true size for a clean break over sneakers or derbies.',
+    measurements: {
+      S: 'Waist 29–30" · Inseam 30.5"',
+      M: 'Waist 31–32" · Inseam 31"',
+      L: 'Waist 33–34" · Inseam 31.5"',
+      XL: 'Waist 35–36" · Inseam 32"',
+    },
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: [
+      { name: 'Charcoal', hex: '#46484A' },
+      { name: 'Warm Taupe', hex: '#A3998C' },
+      { name: 'Ink Black', hex: '#171718' },
+    ],
+    weatherTags: ['warm', 'mild', 'cool'],
+    occasionTags: ['smart', 'everyday'],
+  },
+];
