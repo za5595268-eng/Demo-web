@@ -106,7 +106,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
                   aria-pressed={isSelected}
                   className={`w-5 h-5 rounded-full border transition-transform duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 focus-visible:ring-[#141413] ${
                     isSelected
-                      ? 'ring-1.5 ring-[#141413] ring-offset-2 border-[#141413]/30 scale-105'
+                      ? 'ring-2 ring-[#141413] ring-offset-2 border-[#141413]/30 scale-105'
                       : 'border-[#141413]/20 hover:scale-105'
                   }`}
                   style={{ backgroundColor: color.hex }}
